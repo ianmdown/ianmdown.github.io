@@ -227,6 +227,28 @@
             word-break: break-all;
         }
 
+        .award-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 16px;
+        }
+
+        .award-name {
+            color: var(--text);
+            font-weight: 600;
+        }
+
+        .award-year {
+            color: var(--text-soft);
+            white-space: nowrap;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .award-item .citation {
+            margin-top: 4px;
+        }
+
         .pdf-link {
             flex-shrink: 0;
             background: var(--accent);
@@ -419,6 +441,39 @@
                             </span>
                             <a class="pdf-link" href="journal_papers/2024%20JMSE%20TPODS%20GNC.pdf" target="_blank">Download PDF</a>
                         </div>
+                    </li>
+
+                </ul>
+            </section>
+
+            <section>
+                <h2>Awards &amp; Recognition</h2>
+
+                <ul class="pub-list">
+
+                    <!-- TODO: replace with real awards, newest first -->
+                    <li class="pub-item award-item">
+                        <div class="award-head">
+                            <span class="award-name">Journal of Guidance, Control, and Dynamics Excellent Reviewer</span>
+                            <span class="award-year">2026</span>
+                        </div>
+                        <div class="citation">American Institute of Aeronautics and Astronautics</div>
+                    </li>
+
+                    <li class="pub-item award-item">
+                        <div class="award-head">
+                            <span class="award-name">Hagler Institute of Advanced Study Graduate Fellowship</span>
+                            <span class="award-year">2022-2023</span>
+                        </div>
+                        <div class="citation">Texas A&amp;M University</div>
+                    </li>
+
+                    <li class="pub-item award-item">
+                        <div class="award-head">
+                            <span class="award-name">National Excellence in Aerospace Sciences Fellowship</span>
+                            <span class="award-year">2021-2025</span>
+                        </div>
+                        <div class="citation">Texas A&amp;M University</div>
                     </li>
 
                 </ul>
